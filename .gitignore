@@ -1,0 +1,18 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Large 3D asset pack (5GB, exceeds remote repo limit)
+/Assets/CyberpunkCity/
+
+# VS generated files
+*.csproj
+*.sln
+*.suo
+.vsconfig
+.vs/
